@@ -2,10 +2,15 @@
 
 ## Prerequisites
 
-Install WSL3
+Install WSL3 in Powershell
 
 ```
-function test() {
-  console.log("notice the blank line before this function?");
-}
+wsl.exe --install
+```
+
+Install Ubuntu 26.04 image for WSL
+https://releases.ubuntu.com/26.04.1/ubuntu-26.04.1-wsl-amd64.wsl
+
+```
+wsl --install --from-file "$env:USERPROFILE\Downloads\ubuntu-26.04.1-wsl-amd64\ubuntu-26.04.1-wsl-amd64.wsl"
 ```
