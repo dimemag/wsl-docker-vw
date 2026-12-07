@@ -9,6 +9,7 @@ wsl.exe --install
 ```
 
 Install Ubuntu 26.04 image for WSL
+
 https://releases.ubuntu.com/26.04.1/ubuntu-26.04.1-wsl-amd64.wsl
 
 ```
